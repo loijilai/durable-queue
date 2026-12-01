@@ -5,8 +5,8 @@ const TIMEOUT_MS = 5000;
 const RETRY_MS = 30000;
 
 /**
- * 後端（AWS stack）平常是關機的，demo 才 terraform apply 開起來。
- * 前端掛在 Vercel 上永遠在線，所以要主動告訴訪客「不是網站壞了，是後端沒開」。
+ * 後端（AWS stack）已經永久拆除，前端留在 Vercel 當靜態 demo。
+ * 要主動告訴訪客「不是網站壞了，是後端已經退役」。
  *
  * 只在「掛掉」時顯示，且一旦探到活著就停止輪詢 —— Appendix 那頁的
  * probe 是刻意要讓人看到紅格子的，這條 banner 不該跟著閃。
@@ -42,8 +42,8 @@ function BackendStatus() {
     <div className="backend-banner" role="status">
       <span className="backend-banner-dot" />
       <span>
-        <strong>Backend asleep.</strong> AWS stack is torn down between demos —
-        live API calls will fail.
+        <strong>Backend retired.</strong> The AWS stack has been torn down for
+        good — this is a static demo, so live API calls are disabled.
       </span>
     </div>
   );

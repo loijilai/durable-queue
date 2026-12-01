@@ -1,7 +1,9 @@
 # durable-queue
 
 [![CI/CD](https://github.com/loijilai/durable-queue/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/loijilai/durable-queue/actions/workflows/ci-cd.yml)
-[![Live demo](https://img.shields.io/badge/demo-app.loijilai.site-black)](https://app.loijilai.site)
+[![Live demo](https://img.shields.io/badge/demo-durable--queue.vercel.app-black)](https://durable-queue.vercel.app/)
+
+> The AWS backend has been retired. The live demo is the static frontend only: the walkthrough pages still work, but sign-in and the job queue need the API and are disabled.
 
 A distributed system built to answer one question : **how to make sure a job that was accepted actually gets done, even when the process running it dies halfway through?**
 
@@ -63,10 +65,10 @@ A burst of 250 jobs (24 s each): Worker Count reaches the ceiling of 67 and the 
 
 ## Deep dives
 
-1. **[Durability](https://app.loijilai.site/durability)**
-2. **[Concurrency](https://app.loijilai.site/durability)** — at-least-once delivery means two workers can legitimately hold the same job at once.
-3. **[Scalability](https://app.loijilai.site/scalability)** — Lambda scales with the **Backlog** up to a Scaling Ceiling set by the database, not by compute.
-4. **[Security](https://app.loijilai.site/security)**
+1. **[Durability](https://durable-queue.vercel.app/durability)**
+2. **[Concurrency](https://durable-queue.vercel.app/durability)** — at-least-once delivery means two workers can legitimately hold the same job at once.
+3. **[Scalability](https://durable-queue.vercel.app/scalability)** — Lambda scales with the **Backlog** up to a Scaling Ceiling set by the database, not by compute.
+4. **[Security](https://durable-queue.vercel.app/security)**
 
 ## Deployment pipeline
 
